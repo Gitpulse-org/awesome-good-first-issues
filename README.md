@@ -53,6 +53,10 @@ Beginner-friendly frontend framework
 Microsoft’s official TS repo  
 🔗 https://github.com/microsoft/TypeScript/labels/good%20first%20issue
 
+### **DocRescue**
+Recover text from damaged documents in the browser. Tasks cover file handling, Unicode and XML.
+🔗 https://github.com/kardoonIN/DocRescue/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee
+
 ---
 
 # 🐍 Python
